@@ -6,6 +6,8 @@ import MinionTable from './components/MinionTable'
 import { ThemeProvider } from '@mui/material/styles'
 import theme from './ui/theme'
 import CssBaseline from '@mui/material/CssBaseline'
+import TitleBar from './components/TitleBar'
+import MinionContextProvider from './context/MinionContextProvider'
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -13,7 +15,10 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <MinionTable />
+      <MinionContextProvider>
+        {/* <TitleBar /> */}
+        <MinionTable />
+      </MinionContextProvider>
     </ThemeProvider>
   )
 }

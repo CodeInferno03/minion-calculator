@@ -10,33 +10,68 @@ import Box from "@mui/material/Box";
 
 import minions from "../data/minions.json";
 import { minionNpcProfit } from "../utils/minionProfit";
+import TitleBar from "./TitleBar";
+import { MinionContext } from "../context/contexts";
+import { formatNum } from "../utils/parseProfit";
 
 function MinionTable() {
-  const [data, setData] = React.useState(undefined);
+  const { data, setData, filters } = React.useContext(MinionContext);
+  const displayData = React.useMemo(() => {
+    if (!data) return;
+
+    let filtered = data;
+
+    if (filters.name) {
+      const q = filters.name.toLowerCase();
+      filtered = filtered.filter((m) => m.name.toLowerCase().includes(q));
+    }
+
+    filtered = filtered.filter(
+      (m) => m.tier >= filters.tierMin && m.tier <= filters.tierMax,
+    );
+
+    if (filters.profitMin != null) {
+      filtered = filtered.filter((m) => m.profit.average >= filters.profitMin);
+    }
+
+    if (filters.profitMax != null) {
+      filtered = filtered.filter((m) => m.profit.average <= filters.profitMax);
+    }
+
+    return filtered;
+  }, [data, filters]);
+
   React.useEffect(() => {
     const minionData = minions
       .map((minion) => minionNpcProfit(24 * 7 * 3600, minion))
       .flat()
-      .filter((element) => element.tier <= 11)
-      .sort((a, b) => b.profit.average - a.profit.average);
+      .filter((element) => element.tier)
+      .sort((a, b) => {
+        if (b.profit.average === a.profit.average) {
+          return b.tier - a.tier;
+        }
+        return b.profit.average - a.profit.average;
+      })
+      .map((element, index) => ({
+        ...element,
+        ranking: index + 1,
+      }));
 
     setData(minionData);
   }, []);
 
-  const formatNum = (num) => {
-    return num.toLocaleString(undefined, {
-      minimumFractionDigits: 2,
-      maximumFractionDigits: 2,
-    });
-  };
-
-  const columnHeaders = ["Name", "Tier", "NPC sell range", "Avg NPC profit"];
+  const columnHeaders = [
+    "Ranking",
+    "Name",
+    "Tier",
+    "NPC sell range",
+    "Avg NPC profit",
+  ];
 
   return (
     <Box sx={{ width: "100%" }}>
-      <Paper
-        sx={{ width: "100%", mb: 2, display: "flex", flexDirection: "column" }}
-      >
+      <TitleBar />
+      <Paper sx={{ mb: 2, display: "flex", flexDirection: "column" }}>
         <TableContainer
           sx={{
             border: "1em solid rgba(255, 255, 255, 0.35)",
@@ -56,15 +91,21 @@ function MinionTable() {
               </TableRow>
             </TableHead>
             <TableBody>
-              {data?.map((minion, i) => (
+              {displayData?.map((minion, i) => (
                 <TableRow
                   key={i}
-                  sx={{ "&:last-child td, &:last-child th": { border: 0 } }}
+                  sx={{
+                    "&:last-child td, &:last-child th": { border: 0 },
+                    "&:hover": {
+                      backgroundColor: "rgba(79, 209, 197, 0.06)",
+                    },
+                  }}
                 >
+                  <TableCell align="center">{minion.ranking}</TableCell>
                   <TableCell align="center">{minion.name}</TableCell>
                   <TableCell align="center">{minion.tier}</TableCell>
                   <TableCell align="center">
-                    {formatNum(minion.profit.lower)} - {" "}
+                    {formatNum(minion.profit.lower)} -{" "}
                     {formatNum(minion.profit.upper)}
                   </TableCell>
                   <TableCell align="center">
