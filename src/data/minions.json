@@ -1,0 +1,1934 @@
+[
+  {
+    "name": "Cobblestone Minion",
+    "tier_speeds": [
+      14,
+      14,
+      12,
+      12,
+      10,
+      10,
+      9,
+      9,
+      8,
+      8,
+      7,
+      6
+    ],
+    "resources": [
+      {
+        "resource": "cobblestone",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 1,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Obsidian Minion",
+    "tier_speeds": [
+      45,
+      45,
+      42,
+      42,
+      39,
+      39,
+      35,
+      35,
+      30,
+      30,
+      24,
+      21
+    ],
+    "resources": [
+      {
+        "resource": "obsidian",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 7,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Glowstone Minion",
+    "tier_speeds": [
+      25,
+      25,
+      23,
+      23,
+      21,
+      21,
+      19,
+      19,
+      16,
+      16,
+      13,
+      11
+    ],
+    "resources": [
+      {
+        "resource": "glowstone dust",
+        "amount_range": [
+          2,
+          4
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Gravel Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      19,
+      19,
+      16,
+      16,
+      13
+    ],
+    "resources": [
+      {
+        "resource": "gravel",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Sand Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      19,
+      19,
+      16,
+      16,
+      13
+    ],
+    "resources": [
+      {
+        "resource": "sand",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Red Sand Minion",
+    "tier_speeds": [
+      26,
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      16,
+      13,
+      11
+    ],
+    "resources": [
+      {
+        "resource": "red sand",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Mycelium Minion",
+    "tier_speeds": [
+      26,
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      16,
+      13,
+      11
+    ],
+    "resources": [
+      {
+        "resource": "mycelium",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Ice Minion",
+    "tier_speeds": [
+      14,
+      14,
+      12,
+      12,
+      10,
+      10,
+      9,
+      9,
+      8,
+      8,
+      7,
+      6
+    ],
+    "resources": [
+      {
+        "resource": "ice",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 0.5,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Coal Minion",
+    "tier_speeds": [
+      15,
+      15,
+      13,
+      13,
+      12,
+      12,
+      10,
+      10,
+      9,
+      9,
+      7,
+      6
+    ],
+    "resources": [
+      {
+        "resource": "coal",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Iron Minion",
+    "tier_speeds": [
+      17,
+      17,
+      15,
+      15,
+      14,
+      14,
+      12,
+      12,
+      10,
+      10,
+      8,
+      7
+    ],
+    "resources": [
+      {
+        "resource": "iron ore",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Gold Minion",
+    "tier_speeds": [
+      22,
+      22,
+      20,
+      20,
+      18,
+      18,
+      16,
+      16,
+      14,
+      14,
+      11,
+      9
+    ],
+    "resources": [
+      {
+        "resource": "gold ore",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 4,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Diamond Minion",
+    "tier_speeds": [
+      29,
+      29,
+      27,
+      27,
+      25,
+      25,
+      22,
+      22,
+      19,
+      19,
+      15,
+      12
+    ],
+    "resources": [
+      {
+        "resource": "diamond",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 8,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Lapis Minion",
+    "tier_speeds": [
+      29,
+      29,
+      27,
+      27,
+      25,
+      25,
+      23,
+      23,
+      21,
+      21,
+      18,
+      16
+    ],
+    "resources": [
+      {
+        "resource": "lapis lazuli",
+        "amount_range": [
+          3,
+          6
+        ],
+        "npc_price": 1,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Redstone Minion",
+    "tier_speeds": [
+      29,
+      29,
+      27,
+      27,
+      25,
+      25,
+      23,
+      23,
+      21,
+      21,
+      18,
+      16
+    ],
+    "resources": [
+      {
+        "resource": "redstone dust",
+        "amount_range": [
+          3,
+          6
+        ],
+        "npc_price": 1,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Emerald Minion",
+    "tier_speeds": [
+      28,
+      28,
+      26,
+      26,
+      24,
+      24,
+      21,
+      21,
+      18,
+      18,
+      14,
+      12
+    ],
+    "resources": [
+      {
+        "resource": "emerald",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 6,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Quartz Minion",
+    "tier_speeds": [
+      22.5,
+      22.5,
+      21,
+      21,
+      19,
+      19,
+      17,
+      17,
+      14.5,
+      14.5,
+      11.5,
+      10
+    ],
+    "resources": [
+      {
+        "resource": "nether quartz",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 4,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "End Stone Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      19,
+      19,
+      16,
+      16,
+      13
+    ],
+    "resources": [
+      {
+        "resource": "end stone",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Mithril Minion",
+    "tier_speeds": [
+      80,
+      80,
+      75,
+      75,
+      70,
+      70,
+      65,
+      65,
+      60,
+      60,
+      55,
+      50
+    ],
+    "resources": [
+      {
+        "resource": "mithril",
+        "amount_range": [
+          2,
+          2
+        ],
+        "npc_price": 8,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Hard Stone Minion",
+    "tier_speeds": [
+      14,
+      14,
+      12,
+      12,
+      10,
+      10,
+      9,
+      9,
+      8,
+      8,
+      7,
+      6
+    ],
+    "resources": [
+      {
+        "resource": "hard stone",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 1,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Snow Minion",
+    "tier_speeds": [
+      13,
+      13,
+      12,
+      12,
+      11,
+      11,
+      9.5,
+      9.5,
+      8,
+      8,
+      6.5,
+      5.8
+    ],
+    "resources": [
+      {
+        "resource": "snowball",
+        "amount_range": [
+          4,
+          4
+        ],
+        "npc_price": 1,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Oak Minion",
+    "tier_speeds": [
+      48,
+      48,
+      45,
+      45,
+      42,
+      42,
+      38,
+      38,
+      33,
+      33,
+      27
+    ],
+    "resources": [
+      {
+        "resource": "oak log",
+        "amount_range": [
+          4,
+          4
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Birch Minion",
+    "tier_speeds": [
+      48,
+      48,
+      45,
+      45,
+      42,
+      42,
+      38,
+      38,
+      33,
+      33,
+      27
+    ],
+    "resources": [
+      {
+        "resource": "birch log",
+        "amount_range": [
+          4,
+          4
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Spruce Minion",
+    "tier_speeds": [
+      48,
+      48,
+      45,
+      45,
+      42,
+      42,
+      38,
+      38,
+      33,
+      33,
+      27
+    ],
+    "resources": [
+      {
+        "resource": "spruce log",
+        "amount_range": [
+          4,
+          4
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Jungle Minion",
+    "tier_speeds": [
+      48,
+      48,
+      45,
+      45,
+      42,
+      42,
+      38,
+      38,
+      33,
+      33,
+      27
+    ],
+    "resources": [
+      {
+        "resource": "jungle log",
+        "amount_range": [
+          4,
+          4
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Dark Oak Minion",
+    "tier_speeds": [
+      48,
+      48,
+      45,
+      45,
+      42,
+      42,
+      38,
+      38,
+      33,
+      33,
+      27
+    ],
+    "resources": [
+      {
+        "resource": "dark oak log",
+        "amount_range": [
+          4,
+          4
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Acacia Minion",
+    "tier_speeds": [
+      48,
+      48,
+      45,
+      45,
+      42,
+      42,
+      38,
+      38,
+      33,
+      33,
+      27
+    ],
+    "resources": [
+      {
+        "resource": "acacia log",
+        "amount_range": [
+          4,
+          4
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Flower Minion",
+    "tier_speeds": [
+      30,
+      29,
+      28,
+      27,
+      26,
+      25,
+      24,
+      23,
+      22,
+      20,
+      18,
+      15
+    ],
+    "resources": [
+      {
+        "resource": "poppy",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 57.6,
+        "chance": 0.072
+      },
+      {
+        "resource": "dandelion",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 1,
+        "chance": 0.928
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Fishing Minion",
+    "tier_speeds": [
+      75,
+      75,
+      72,
+      72,
+      68,
+      68,
+      62.5,
+      62.5,
+      53,
+      53,
+      35,
+      30
+    ],
+    "resources": [
+      {
+        "resource": "raw cod",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 6,
+        "chance": 1
+      },
+      {
+        "resource": "raw salmon",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 10,
+        "chance": 0.25
+      },
+      {
+        "resource": "pufferfish",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 15,
+        "chance": 0.12
+      },
+      {
+        "resource": "tropical fish",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 20,
+        "chance": 0.04
+      },
+      {
+        "resource": "prismarine crystals",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 0.03
+      },
+      {
+        "resource": "prismarine shard",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 0.03
+      },
+      {
+        "resource": "sponge",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 0.03
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Clay Minion",
+    "tier_speeds": [
+      32,
+      32,
+      30,
+      30,
+      27.5,
+      27.5,
+      24,
+      24,
+      20,
+      20,
+      16,
+      12
+    ],
+    "resources": [
+      {
+        "resource": "clay",
+        "amount_range": [
+          4,
+          4
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Wheat Minion",
+    "tier_speeds": [
+      15,
+      15,
+      13,
+      13,
+      11,
+      11,
+      10,
+      10,
+      9,
+      9,
+      8,
+      7
+    ],
+    "resources": [
+      {
+        "resource": "wheat",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 6,
+        "chance": 1
+      },
+      {
+        "resource": "seeds",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Melon Minion",
+    "tier_speeds": [
+      24,
+      24,
+      22.5,
+      22.5,
+      21,
+      21,
+      18.5,
+      18.5,
+      16,
+      16,
+      13,
+      10
+    ],
+    "resources": [
+      {
+        "resource": "melon",
+        "amount_range": [
+          3,
+          7
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Pumpkin Minion",
+    "tier_speeds": [
+      32,
+      32,
+      30,
+      30,
+      27,
+      27,
+      24,
+      24,
+      20,
+      20,
+      16,
+      12
+    ],
+    "resources": [
+      {
+        "resource": "pumpkin",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 10,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Carrot Minion",
+    "tier_speeds": [
+      20,
+      20,
+      18,
+      18,
+      16,
+      16,
+      14,
+      14,
+      12,
+      12,
+      10,
+      8
+    ],
+    "resources": [
+      {
+        "resource": "carrot",
+        "amount_range": [
+          2,
+          4
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Potato Minion",
+    "tier_speeds": [
+      20,
+      20,
+      18,
+      18,
+      16,
+      16,
+      14,
+      14,
+      12,
+      12,
+      10,
+      8
+    ],
+    "resources": [
+      {
+        "resource": "potato",
+        "amount_range": [
+          2,
+          4
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Mushroom Minion",
+    "tier_speeds": [
+      30,
+      30,
+      28,
+      28,
+      26,
+      26,
+      23,
+      23,
+      20,
+      20,
+      16,
+      12
+    ],
+    "resources": [
+      {
+        "resource": "red mushroom",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 10,
+        "chance": 0.5
+      },
+      {
+        "resource": "brown mushroom",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 10,
+        "chance": 0.5
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Cactus Minion",
+    "tier_speeds": [
+      27,
+      27,
+      25,
+      25,
+      23,
+      23,
+      21,
+      21,
+      18,
+      18,
+      15,
+      12
+    ],
+    "resources": [
+      {
+        "resource": "cactus",
+        "amount_range": [
+          3,
+          3
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Cocoa Beans Minion",
+    "tier_speeds": [
+      27,
+      27,
+      25,
+      25,
+      23,
+      23,
+      21,
+      21,
+      18,
+      18,
+      15,
+      12
+    ],
+    "resources": [
+      {
+        "resource": "cocoa bean",
+        "amount_range": [
+          3,
+          3
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Sugar Cane Minion",
+    "tier_speeds": [
+      22,
+      22,
+      20,
+      20,
+      18,
+      18,
+      16,
+      16,
+      14.5,
+      14.5,
+      12,
+      9
+    ],
+    "resources": [
+      {
+        "resource": "sugar cane",
+        "amount_range": [
+          3,
+          3
+        ],
+        "npc_price": 4,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Nether Wart Minion",
+    "tier_speeds": [
+      50,
+      50,
+      47,
+      47,
+      44,
+      44,
+      41,
+      41,
+      38,
+      38,
+      32,
+      27
+    ],
+    "resources": [
+      {
+        "resource": "nether wart",
+        "amount_range": [
+          2,
+          4
+        ],
+        "npc_price": 4,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Cow Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      20,
+      20,
+      17,
+      17,
+      13,
+      10
+    ],
+    "resources": [
+      {
+        "resource": "raw beef",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 4,
+        "chance": 1
+      },
+      {
+        "resource": "leather",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Pig Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      20,
+      20,
+      17,
+      17,
+      13,
+      10
+    ],
+    "resources": [
+      {
+        "resource": "raw porkchop",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Chicken Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      20,
+      20,
+      18,
+      18,
+      15,
+      12
+    ],
+    "resources": [
+      {
+        "resource": "raw chicken",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 4,
+        "chance": 1
+      },
+      {
+        "resource": "feather",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Sheep Minion",
+    "tier_speeds": [
+      24,
+      24,
+      22,
+      22,
+      20,
+      20,
+      18,
+      18,
+      16,
+      16,
+      12,
+      9
+    ],
+    "resources": [
+      {
+        "resource": "mutton",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 1
+      },
+      {
+        "resource": "wool",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Rabbit Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      20,
+      20,
+      17,
+      17,
+      13,
+      10
+    ],
+    "resources": [
+      {
+        "resource": "raw rabbit",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 4,
+        "chance": 1
+      },
+      {
+        "resource": "rabbit hide",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 0.7
+      },
+      {
+        "resource": "rabbit's foot",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 0.7
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Sunflower Minion",
+    "tier_speeds": [
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      17,
+      16,
+      15,
+      14
+    ],
+    "resources": [
+      {
+        "resource": "sunflower",
+        "amount_range": [
+          2,
+          2
+        ],
+        "npc_price": 4,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Zombie Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      20,
+      20,
+      17,
+      17,
+      13
+    ],
+    "resources": [
+      {
+        "resource": "rotten flesh",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 2,
+        "chance": 1
+      },
+      {
+        "resource": "carrot",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 0.01
+      },
+      {
+        "resource": "potato",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 0.01
+      },
+      {
+        "resource": "poisonous potato",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 10,
+        "chance": 0.02
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Revenant Minion",
+    "tier_speeds": [
+      29,
+      29,
+      26,
+      26,
+      23,
+      23,
+      19,
+      19,
+      14.5,
+      14.5,
+      10,
+      8
+    ],
+    "resources": [
+      {
+        "resource": "rotten flesh",
+        "amount_range": [
+          2,
+          5
+        ],
+        "npc_price": 2,
+        "chance": 1
+      },
+      {
+        "resource": "diamond",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 8,
+        "chance": 0.2
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Voidling Minion",
+    "tier_speeds": [
+      45,
+      45,
+      42,
+      42,
+      39,
+      39,
+      35,
+      35,
+      30,
+      30,
+      24
+    ],
+    "resources": [
+      {
+        "resource": "obsidian",
+        "amount_range": [
+          2,
+          3
+        ],
+        "npc_price": 7,
+        "chance": 1
+      },
+      {
+        "resource": "nether quartz",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 4,
+        "chance": 0.4
+      },
+      {
+        "resource": "enchanted ender pearl",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 140,
+        "chance": 0.00625
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Inferno Minion",
+    "tier_speeds": [],
+    "resources": [],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Vampire Minion",
+    "tier_speeds": [
+      190,
+      190,
+      175,
+      175,
+      160,
+      160,
+      140,
+      140,
+      117,
+      117,
+      95
+    ],
+    "resources": [
+      {
+        "resource": "hemovibe",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 100,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Skeleton Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      20,
+      20,
+      17,
+      17,
+      13
+    ],
+    "resources": [
+      {
+        "resource": "bone",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 2,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Creeper Minion",
+    "tier_speeds": [
+      27,
+      27,
+      25,
+      25,
+      23,
+      23,
+      21,
+      21,
+      18,
+      18,
+      14
+    ],
+    "resources": [
+      {
+        "resource": "gunpowder",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 4,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Spider Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      20,
+      20,
+      17,
+      17,
+      13
+    ],
+    "resources": [
+      {
+        "resource": "string",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 1
+      },
+      {
+        "resource": "spider eye",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 0.5
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Tarantula Minion",
+    "tier_speeds": [
+      29,
+      29,
+      26,
+      26,
+      23,
+      23,
+      19,
+      19,
+      14.5,
+      14.5,
+      10,
+      8
+    ],
+    "resources": [
+      {
+        "resource": "string",
+        "amount_range": [
+          2,
+          5
+        ],
+        "npc_price": 3,
+        "chance": 1
+      },
+      {
+        "resource": "spider eye",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 1
+      },
+      {
+        "resource": "iron ingot",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 0.2
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Cave Spider Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      20,
+      20,
+      17,
+      17,
+      13
+    ],
+    "resources": [
+      {
+        "resource": "string",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 0.5
+      },
+      {
+        "resource": "spider eye",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 3,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Blaze Minion",
+    "tier_speeds": [
+      33,
+      33,
+      31,
+      31,
+      28.5,
+      28.5,
+      25,
+      25,
+      21,
+      21,
+      16.5,
+      15
+    ],
+    "resources": [
+      {
+        "resource": "blaze rod",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 9,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Magma Cube Minion",
+    "tier_speeds": [
+      32,
+      32,
+      30,
+      30,
+      28,
+      28,
+      25,
+      25,
+      22,
+      22,
+      18,
+      16
+    ],
+    "resources": [
+      {
+        "resource": "magma cream",
+        "amount_range": [
+          1,
+          3
+        ],
+        "npc_price": 8,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Enderman minion",
+    "tier_speeds": [
+      32,
+      32,
+      30,
+      30,
+      28,
+      28,
+      25,
+      25,
+      22,
+      22,
+      18
+    ],
+    "resources": [
+      {
+        "resource": "ender pearl",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 7,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Ghast Minion",
+    "tier_speeds": [
+      50,
+      50,
+      47,
+      47,
+      44,
+      44,
+      41,
+      41,
+      38,
+      38,
+      32,
+      30
+    ],
+    "resources": [
+      {
+        "resource": "ghast tear",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 16,
+        "chance": 1
+      }
+    ],
+    "diamond_spreading": true
+  },
+  {
+    "name": "Slime Minion",
+    "tier_speeds": [
+      26,
+      26,
+      24,
+      24,
+      22,
+      22,
+      19,
+      19,
+      16,
+      16,
+      12
+    ],
+    "resources": [
+      {
+        "resource": "slime ball",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 1
+      },
+      {
+        "resource": "slime ball",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 0.5
+      },
+      {
+        "resource": "slime ball",
+        "amount_range": [
+          1,
+          1
+        ],
+        "npc_price": 5,
+        "chance": 0.5
+      }
+    ],
+    "diamond_spreading": true
+  }
+]

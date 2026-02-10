@@ -1,0 +1,89 @@
+{
+  "fuels": [
+    {
+      "name": "coal",
+      "duration": 1800,
+      "speed": 1.05
+    },
+    {
+      "name": "charcoal",
+      "duration": 1800,
+      "speed": 1.05
+    },
+    {
+      "name": "block of coal",
+      "duration": 18000,
+      "speed": 1.05
+    },
+    {
+      "name": "enchanted coal",
+      "duration": 86400,
+      "speed": 1.1
+    },
+    {
+      "name": "enchanted charcoal",
+      "duration": 129600,
+      "speed": 1.2
+    },
+    {
+      "name": "hamster wheel",
+      "duration": 86400,
+      "speed": 1.5
+    },
+    {
+      "name": "foul flesh",
+      "duration": 18000,
+      "speed": 1.9
+    },
+    {
+      "name": "enchanted bread",
+      "duration": 43200,
+      "speed": 1.05
+    },
+    {
+      "name": "catalyst",
+      "duration": 10800,
+      "speed": 3
+    },
+    {
+      "name": "hyper catalyst",
+      "duration": 21600,
+      "speed": 4
+    },
+    {
+      "name": "tasty cheese",
+      "duration": 3600,
+      "speed": 2
+    },
+    {
+      "name": "inferno minion fuel",
+      "duration": 0,
+      "speed": 1
+    },
+    {
+      "name": "solar panel",
+      "duration": -1,
+      "speed": 1.125
+    },
+    {
+      "name": "enchanted lava bucket",
+      "duration": -1,
+      "speed": 1.25
+    },
+    {
+      "name": "magma bucket",
+      "duration": -1,
+      "speed": 1.3
+    },
+    {
+      "name": "plasma bucket",
+      "duration": -1,
+      "speed": 1.35
+    },
+    {
+      "name": "everburning flame",
+      "duration": -1,
+      "speed": 1.35
+    }
+  ]
+}
