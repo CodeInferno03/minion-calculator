@@ -43,7 +43,7 @@ function MinionTable() {
 
   React.useEffect(() => {
     const minionData = minions
-      .map((minion) => minionNpcProfit(24 * 7 * 3600, minion))
+      .map((minion) => minionNpcProfit(30 * 24 * 3600, minion))
       .flat()
       .filter((element) => element.tier)
       .sort((a, b) => {

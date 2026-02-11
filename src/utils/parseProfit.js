@@ -16,5 +16,7 @@ export function formatNum(num) {
     return `${(num / 1000000).toFixed(2)}M`;
   } else if (num > 999) {
     return `${(num / 1000).toFixed(2)}K`;
+  } else {
+    return `${num?.toFixed(2)}`;
   }
 }

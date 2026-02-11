@@ -2,8 +2,8 @@
 
 function hasReducedInterval(name) {
   return [
-    "Pumpkin Minion",
-    "Melon Minion",
+    // "Pumpkin Minion",
+    // "Melon Minion",
     "Fishing Minion",
     "Cocoa Bean Minion",
   ].includes(name);
@@ -84,44 +84,6 @@ export function minionNpcProfit(time, minion) {
     }
 
     const average = (lower + upper) / 2;
-
-    // let perActionLower = 0;
-    // let perActionUpper = 0;
-    // let perActionAverage = 0;
-    // let avgMaterialsPerAction = 0;
-
-    // for (const res of minion.resources) {
-    //   const [min, max] = res.amount_range;
-    //   const { chance, npc_price } = res;
-
-    //   // bounds
-    //   const lowerAmount = chance === 1 ? min : 0;
-    //   const upperAmount = max;
-
-    //   perActionLower += lowerAmount * npc_price;
-    //   perActionUpper += upperAmount * npc_price;
-
-    //   // expected value
-    //   const avgAmount = chance * ((min + max) / 2);
-    //   perActionAverage += avgAmount * npc_price;
-    //   avgMaterialsPerAction += avgAmount;
-    // }
-
-    // let lower = perActionLower * totalActions;
-    // let upper = perActionUpper * totalActions;
-    // let average = perActionAverage * totalActions;
-
-    // // Diamond Spreading
-    // if (minion.diamond_spreading) {
-    //   const { lowerProfit, upperProfit } = diamondSpreadingProfit(
-    //     avgMaterialsPerAction,
-    //     totalActions,
-    //   );
-
-    //   lower += lowerProfit;
-    //   upper += upperProfit;
-    //   average += (lowerProfit + upperProfit) / 2;
-    // }
 
     results.push({
       name: minion.name,

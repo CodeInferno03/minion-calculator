@@ -79,14 +79,14 @@ function FilterMenu({ anchorEl, onClose }) {
                 size="small"
                 label="Min"
                 placeholder="100K"
-                value={formatNum(filters.profitMin)}
+                value={formatNum(filters.profitMin) ? formatNum(filters.profitMin) : ""}
                 onChange={handleProfit("profitMin")}
               />
               <TextField
                 size="small"
                 label="Max"
                 placeholder="600K"
-                value={formatNum(filters.profitMax)}
+                value={formatNum(filters.profitMax) ? formatNum(filters.profitMax) : ""}
                 onChange={handleProfit("profitMax")}
               />
             </Stack>
